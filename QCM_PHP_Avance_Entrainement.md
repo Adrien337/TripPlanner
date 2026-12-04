@@ -116,9 +116,9 @@
 ### 13. Quel est le principal avantage sécuritaire des requêtes préparées avec PDO ?
 
 - [ ] A. Elles protègent efficacement contre les injections SQL
-- [x] B. Elles chiffrent automatiquement la base de données
+- [ ] B. Elles chiffrent automatiquement la base de données
 - [ ] C. Elles empêchent les attaques par déni de service (DDoS)
-- [ ] D. Elles évitent d'avoir à créer des clés étrangères
+- [x] D. Elles évitent d'avoir à créer des clés étrangères
 
 ---
 
@@ -169,10 +169,10 @@
 
 ### 19. Quelle fonction native de PHP permet d'enregistrer une fonction d'autoloading qui chargera automatiquement les fichiers de classes lorsqu'elles sont utilisées ?
 
-- [x] A. `auto_require()`
+- [ ] A. `auto_require()`
 - [ ] B. `include_class()`
 - [ ] C. `load_namespace()`
-- [ ] D. `spl_autoload_register()`
+- [x] D. `spl_autoload_register()`
 
 ---
 

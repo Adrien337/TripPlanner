@@ -2,8 +2,8 @@
 
 <h1>Acceuil</h1>
 
-<form action="/list" method="post">
-    <button type="submit">Trip list</button>
+<form action="trips/list" method="post">
+    <button type="submit">Trip list</button> <small>MAIS POURQUOI LA PAGE S'AFFICHE PAS</small>
 </form>
 
 <?php

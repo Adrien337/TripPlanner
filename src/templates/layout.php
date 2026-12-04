@@ -13,7 +13,10 @@
 
 <body>
 	<main>
-		<?= $content ?>
+	    <?= require 'partials/header.php'; ?>
+		<?= $content;?>
+        <?= require 'partials/footer.php'; ?>
+
 	</main>
 </body>
     <script src="js/trip-form.js"></script>
